@@ -62,6 +62,6 @@ Comprobaciones hechas:
 
 ## Ideas abiertas
 
-- Repetir la medición con el bot [Gitana](https://github.com/DavierSB/polilexico-gitana), que juega mejor los finales, y ver si cambia el orden de las palabras cortas.
+- Repetir la medición con el bot [Gitana](https://github.com/DavierSB/gitana-scrabble-bot), que juega mejor los finales, y ver si cambia el orden de las palabras cortas.
 - Repartir los puntos entre la palabra principal y los cruces.
 - Hacer jugar entre sí a dos jugadores de vocabulario limitado, para obtener frecuencias más cercanas a las de una mesa real.

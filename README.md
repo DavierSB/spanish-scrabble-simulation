@@ -33,8 +33,8 @@ Las cifras completas están en [results/](results/), y el método, sus límites 
 Requiere Go 1.26 o posterior y los dos archivos del léxico, que **no se incluyen** (ver [lexicon/README.md](lexicon/README.md)).
 
 ```sh
-git clone --recurse-submodules https://github.com/DavierSB/polilexico-game-simulation
-cd polilexico-game-simulation
+git clone --recurse-submodules https://github.com/DavierSB/spanish-scrabble-simulation
+cd spanish-scrabble-simulation
 go build -o bin/ ./cmd/...
 ```
 
@@ -61,7 +61,7 @@ bin/simulate -games 20000 -words - -by scrabbles -top 50 -min-length 7 -max-leng
 | `-top`, `-min` | Solo las N primeras; solo las que alcanzan un mínimo |
 | `-min-length`, `-max-length` | Longitud en fichas (CH, LL y RR cuentan como una) |
 
-Los duelos con vocabulario limitado se repiten en dos pasos. Las familias son archivos CSV de dos columnas (palabra, familia), como los que exporta [polilexico-word-families](https://github.com/DavierSB/polilexico-word-families):
+Los duelos con vocabulario limitado se repiten en dos pasos. Las familias son archivos CSV de dos columnas (palabra, familia), como los que exporta [spanish-word-families](https://github.com/DavierSB/spanish-word-families):
 
 ```sh
 bin/vocabularies -words palabras.csv -families vocabulary_verbal.csv,vocabulary_noverbal.csv -by points -out out
